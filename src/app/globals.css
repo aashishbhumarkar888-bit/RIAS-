@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --jarvis-color: #ff1e42;
+  --jarvis-rgb: 255, 30, 66;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #02040a;
+  color: #fafafa;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+.bg-jarvis-hud {
+  background-color: #03060f;
+  background-image:
+    radial-gradient(
+      circle at 50% 14%,
+      rgba(var(--jarvis-rgb), 0.14),
+      transparent 48%
+    ),
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 44px 44px, 44px 44px;
+}
+
+.hud-panel {
+  border-color: rgba(var(--jarvis-rgb), 0.25);
+  box-shadow: 0 0 30px rgba(var(--jarvis-rgb), 0.08);
+}

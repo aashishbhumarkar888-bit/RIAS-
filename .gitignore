@@ -1,0 +1,34 @@
+# Dependencies
+/node_modules/
+node_modules/
+/.pnp
+.pnp.*
+
+# Next.js & build outputs
+/.next/
+.next/
+/out/
+out/
+/build/
+build/
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets & local environment files (NEVER commit)
+.env
+.env.local
+.env.*.local
+
+# Local RIAS runtime state, JSON fallbacks, cookies, WhatsApp Web & Chrome CDP profiles
+/.rias-data/
+.rias-data/
+.rias-data/chrome-cdp-profile/
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
